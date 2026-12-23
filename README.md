@@ -1,6 +1,6 @@
 ### Hi, I'm Munaza 👋
 
-I'm a backend engineer in Colombo, Sri Lanka. I build event-driven systems for devices and real-time data, mostly in **Go** and **Java**.
+I'm a backend engineer in Wattala, Sri Lanka. I build event-driven systems for devices and real-time data, mostly in **Go** and **Java**.
 Nearly 3 years in enterprise R&D I've built MQTT record-and-replay tooling that runs at 8,000 reads/sec, and Spring Boot APIs I made 40% faster.
 I also ship applied ML, from edge computer vision to LLM-powered apps.
 
@@ -14,4 +14,4 @@ I also ship applied ML, from edge computer vision to LLM-powered apps.
 
 **Tech:** Go · Java / Spring Boot · MQTT · RabbitMQ · Protocol Buffers · PostgreSQL / SQLite · Docker · Prometheus / Grafana · React / TypeScript · PyTorch / TensorFlow
 
-[Portfolio](https://dev-portfolio-munaza.vercel.app) · [LinkedIn](https://www.linkedin.com/in/munaza-naj/)
+[Portfolio](https://www.munaza.codes) · [LinkedIn](https://www.linkedin.com/in/munaza-naj/)
